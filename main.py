@@ -10,7 +10,7 @@ def main() -> None:
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as entry_file:
         entry_file.write(LINE.strip() + "\n")
-    print(LINE)
+    print(LINE.strip())
 
 
 if __name__ == "__main__":
